@@ -14,5 +14,9 @@ tf.truncated_normal: tf.random_normal
     dtype： 输出的数据类型。
     seed：一个Python整数。是随机种子。
     name： 操作的名称(可选)
+维度 shape ? mini-batch ?
+SkiKit-Learn 适用机器学习，是传统的机器学习
+Tensorflow  适用 深度学习，用深度神经网络
+
 
 
